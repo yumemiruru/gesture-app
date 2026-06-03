@@ -1,0 +1,24 @@
+[project]
+name = "gesture-app"
+version = "0.1.0"
+description = "Real-time gesture recognition test app"
+authors = [
+    {name = "name", email = "juriachan0407@gmail.com"}
+]
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "tensorflow>=2.20.0,<3.0.0",
+    "opencv-python>=4.10.0,<5.0.0.0",
+    "numpy>=1.26.0,<3.0.0",
+    "pillow (>=12.2.0,<13.0.0)"
+]
+
+[project.scripts]
+gesture-app = "app.main:main"
+
+[tool.poetry]
+packages = [{ include = "app" }]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
